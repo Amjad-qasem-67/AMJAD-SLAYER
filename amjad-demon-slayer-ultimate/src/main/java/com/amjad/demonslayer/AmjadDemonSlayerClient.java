@@ -15,7 +15,7 @@ import net.fabricmc.fabric.api.client.rendering.v1.HudRenderCallback;
 public class AmjadDemonSlayerClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
-        EntityRendererRegistry.register(ModEntities.DEMON_TRAINER, (dispatcher, context) -> new VillagerEntityRenderer(dispatcher, context.getResourceManager()));
+        EntityRendererRegistry.INSTANCE.register(ModEntities.DEMON_TRAINER, (dispatcher, context) -> new VillagerEntityRenderer(dispatcher, context.getResourceManager()));
         ModKeybindings.registerAll();
         ModNetworking.registerClientReceivers();
 
