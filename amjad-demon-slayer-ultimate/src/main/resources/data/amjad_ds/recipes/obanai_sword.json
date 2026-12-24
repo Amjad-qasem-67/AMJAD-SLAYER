@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " N ",
+    "CNC",
+    " S "
+  ],
+  "key": {
+    "N": {
+      "item": "amjad_ds:nichirin_ingot"
+    },
+    "C": {
+      "item": "amjad_ds:wisteria_essence"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "amjad_ds:obanai_sword",
+    "count": 1
+  }
+}

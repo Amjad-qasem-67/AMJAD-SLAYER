@@ -1,0 +1,47 @@
+{
+  "transform_activate": {
+    "subtitle": "subtitles.amjad_ds.transform",
+    "sounds": [
+      {
+        "name": "minecraft:block.beacon.activate",
+        "stream": false
+      }
+    ]
+  },
+  "slash_heavy": {
+    "subtitle": "subtitles.amjad_ds.slash",
+    "sounds": [
+      {
+        "name": "minecraft:entity.player.attack.sweep",
+        "stream": false
+      }
+    ]
+  },
+  "lightning_dash": {
+    "subtitle": "subtitles.amjad_ds.lightning",
+    "sounds": [
+      {
+        "name": "minecraft:entity.lightning_bolt.thunder",
+        "stream": false
+      }
+    ]
+  },
+  "flame_burst": {
+    "subtitle": "subtitles.amjad_ds.flame",
+    "sounds": [
+      {
+        "name": "minecraft:item.firecharge.use",
+        "stream": false
+      }
+    ]
+  },
+  "ice_freeze": {
+    "subtitle": "subtitles.amjad_ds.ice",
+    "sounds": [
+      {
+        "name": "minecraft:block.glass.break",
+        "stream": false
+      }
+    ]
+  }
+}

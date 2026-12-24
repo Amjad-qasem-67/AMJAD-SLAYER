@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "amjad_ds",
+  "version": "${version}",
+  "name": "Amjad Demon Slayer Ultimate",
+  "description": "Complete Demon Slayer RPG mod for Minecraft 1.16.5 Fabric Loader 0.20.1 with 22 characters, automatic sword transformations, custom 3D weapons, breathing techniques, dynamic HUD, progression, and multiplayer sync.",
+  "authors": [
+    "Amjad"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/"
+  },
+  "license": "MIT",
+  "icon": "assets/amjad_ds/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.amjad.demonslayer.AmjadDemonSlayerMod"
+    ],
+    "client": [
+      "com.amjad.demonslayer.AmjadDemonSlayerClient"
+    ]
+  },
+  "mixins": [
+    "amjad_ds.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric": "*",
+    "minecraft": "1.16.5",
+    "java": ">=8"
+  }
+}

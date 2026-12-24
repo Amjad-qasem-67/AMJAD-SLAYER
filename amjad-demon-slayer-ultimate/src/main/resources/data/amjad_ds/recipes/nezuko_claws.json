@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " N ",
+    "CNC",
+    " S "
+  ],
+  "key": {
+    "N": {
+      "item": "amjad_ds:nichirin_ingot"
+    },
+    "C": {
+      "item": "amjad_ds:demon_blood_vial"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "amjad_ds:nezuko_claws",
+    "count": 1
+  }
+}

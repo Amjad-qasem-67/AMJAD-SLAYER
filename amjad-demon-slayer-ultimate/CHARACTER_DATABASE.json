@@ -1,0 +1,1327 @@
+{
+  "mod": "AMJAD DEMON SLAYER ULTIMATE",
+  "mc_version": "1.16.5",
+  "fabric_loader": "0.20.1",
+  "characters": [
+    {
+      "id": "kokushibo",
+      "name": "Kokushibo",
+      "arabic_name": "كوكوشيبو",
+      "faction": "DEMON",
+      "style": "Moon Breathing",
+      "sword_id": "kokushibo_sword",
+      "sword_name": "Kyokusei Flesh Blade",
+      "archetype": "FLESH_KATANA",
+      "primary": "#7B2CBF",
+      "secondary": "#240046",
+      "accent": "#E0AAFF",
+      "hair": "#1D1128",
+      "skin": "#D8C8D8",
+      "eye": "#F4D35E",
+      "coat": "#3B185F",
+      "blade_a": "#5A189A",
+      "blade_b": "#C77DFF",
+      "guard": "#1A0526",
+      "base_damage": 12.0,
+      "speed_bonus": 0.08,
+      "max_energy": 140,
+      "appearance_canon": "Six-eyed demon with long dark hair in a ponytail, Demon Slayer Mark resembling flames on forehead/neck, dark purple-and-black kimono.",
+      "weapon_canon": "Organic flesh katana forged from his own blood/body, studded with multiple glowing yellow eyes along the blade and crossguard.",
+      "abilities": [
+        [
+          "Dark Moon, Evening Palace",
+          "SLASH_WAVE",
+          6.0,
+          22,
+          10.0,
+          "Wide crescent moon slash releasing sweeping purple arc."
+        ],
+        [
+          "Pearl Flower Moongazing",
+          "MULTI_SLASH",
+          8.0,
+          30,
+          13.0,
+          "Rapid flurry of vertical and horizontal crescent blades."
+        ],
+        [
+          "Loathsome Moon, Chains",
+          "AOE_BURST",
+          11.0,
+          38,
+          16.0,
+          "Circular ring of chaotic miniature moon blades around caster."
+        ],
+        [
+          "Moonbow, Half Moon",
+          "ULTIMATE_STORM",
+          22.0,
+          75,
+          26.0,
+          "Colossal barrage of sweeping crescent waves shredding all nearby foes."
+        ]
+      ],
+      "transform_note": "Activates Transparent World aura and lengthens flesh blade visual effects (Six-Eye Demon Mark glow)."
+    },
+    {
+      "id": "muzan",
+      "name": "Muzan Kibutsuji",
+      "arabic_name": "موزان كيبوتسوجي",
+      "faction": "DEMON",
+      "style": "Biokinesis & Demon Blood",
+      "sword_id": "muzan_blade",
+      "sword_name": "Crimson Biokinesis Whip",
+      "archetype": "WHIP_BLADE",
+      "primary": "#B5171E",
+      "secondary": "#1A0B0E",
+      "accent": "#FF4D6D",
+      "hair": "#111111",
+      "skin": "#EAE4E9",
+      "eye": "#FF0A54",
+      "coat": "#1C1C22",
+      "blade_a": "#6A040F",
+      "blade_b": "#DC2F02",
+      "guard": "#0B090A",
+      "base_damage": 12.5,
+      "speed_bonus": 0.09,
+      "max_energy": 150,
+      "appearance_canon": "Pale skin, sharp plum-red vertical-slit eyes, wavy black hair, formal dark suit or final-form white hair with toothed arm-whips.",
+      "weapon_canon": "Shapeshifting bladed whips extending from his arms and back in combat form.",
+      "abilities": [
+        [
+          "Blood Lash",
+          "SLASH_WAVE",
+          5.0,
+          20,
+          10.5,
+          "Long-range crimson whip sweep piercing targets."
+        ],
+        [
+          "Cell Rupture",
+          "POISON_STRIKE",
+          8.0,
+          28,
+          12.0,
+          "Infectious demon blood strike applying Wither/Poison."
+        ],
+        [
+          "Regenerative Core",
+          "HEAL_BUFF",
+          12.0,
+          35,
+          0.0,
+          "Rapid cellular regeneration restoring health and resistance."
+        ],
+        [
+          "Black Blood, Brambles",
+          "ULTIMATE_STORM",
+          24.0,
+          80,
+          28.0,
+          "Erupting cage of crimson flesh spikes and shockwaves."
+        ]
+      ],
+      "transform_note": "Shifts into Combat Demon Form with crimson biokinetic aura and heightened regeneration."
+    },
+    {
+      "id": "tanjiro",
+      "name": "Tanjiro Kamado",
+      "arabic_name": "تانجيرو كامادو",
+      "faction": "SLAYER",
+      "style": "Sun & Water Breathing",
+      "sword_id": "tanjiro_sword",
+      "sword_name": "Black Sun-Water Nichirin",
+      "archetype": "KATANA",
+      "primary": "#E85D04",
+      "secondary": "#023E8A",
+      "accent": "#FFBA08",
+      "hair": "#3D1318",
+      "skin": "#F2CCB7",
+      "eye": "#7F1D1D",
+      "coat": "#1B9E77",
+      "blade_a": "#1A1A1F",
+      "blade_b": "#E85D04",
+      "guard": "#111111",
+      "base_damage": 9.5,
+      "speed_bonus": 0.06,
+      "max_energy": 120,
+      "appearance_canon": "Burgundy-tipped black hair, forehead scar evolving into Sun Mark, hanafuda earrings, green-and-black checkered haori.",
+      "weapon_canon": "Jet-black Nichirin katana with wheel-shaped dark guard; gains bright red heat-blade state during Sun Breathing.",
+      "abilities": [
+        [
+          "Water Surface Slash",
+          "SLASH_WAVE",
+          4.5,
+          16,
+          8.5,
+          "Focused horizontal water arc slicing enemies ahead."
+        ],
+        [
+          "Water Wheel",
+          "DASH_STRIKE",
+          6.5,
+          22,
+          10.0,
+          "Acrobatic spinning leap slashing through targets."
+        ],
+        [
+          "Hinokami Kagura: Dance",
+          "FLAME_ARC",
+          9.0,
+          32,
+          14.5,
+          "High-power solar flame arc igniting enemies."
+        ],
+        [
+          "Thirteenth Form: Solar Ring",
+          "ULTIMATE_STORM",
+          20.0,
+          68,
+          24.0,
+          "Continuous burning circle of Sun Breathing slashes."
+        ]
+      ],
+      "transform_note": "Awakens Demon Slayer Mark and transitions blade aura from Water blue to Solar crimson."
+    },
+    {
+      "id": "nezuko",
+      "name": "Nezuko Kamado",
+      "arabic_name": "نيزوكو كامادو",
+      "faction": "DEMON",
+      "style": "Blood Demon Art: Exploding Blood",
+      "sword_id": "nezuko_claws",
+      "sword_name": "Exploding Blood Claws",
+      "archetype": "CLAW",
+      "primary": "#FF5D8F",
+      "secondary": "#2B0918",
+      "accent": "#FFC2D4",
+      "hair": "#1C1418",
+      "skin": "#F7D9DC",
+      "eye": "#FF85A1",
+      "coat": "#F497B6",
+      "blade_a": "#FF4D8D",
+      "blade_b": "#FFE5EC",
+      "guard": "#2D4739",
+      "base_damage": 8.5,
+      "speed_bonus": 0.09,
+      "max_energy": 115,
+      "appearance_canon": "Long black hair with orange-pink tips, pink eyes, bamboo muzzle, pink star-patterned kimono with dark haori.",
+      "weapon_canon": "Uses enhanced demon claws, kicks, and pink Blood Demon Art flames (gameplay item modeled as Blood Claws).",
+      "abilities": [
+        [
+          "Crimson Kick",
+          "DASH_STRIKE",
+          4.5,
+          16,
+          8.5,
+          "Explosive forward lunge kick launching foes back."
+        ],
+        [
+          "Exploding Blood",
+          "FLAME_ARC",
+          7.0,
+          24,
+          11.5,
+          "Ignites pink demon flames that hurt hostile mobs."
+        ],
+        [
+          "Demon Growth",
+          "HEAL_BUFF",
+          12.0,
+          30,
+          0.0,
+          "Boosts strength, speed, and rapid regeneration."
+        ],
+        [
+          "Pyrokinetic Blossom",
+          "ULTIMATE_STORM",
+          19.0,
+          62,
+          22.0,
+          "Burst of pink cleansing demon fire in a wide radius."
+        ]
+      ],
+      "transform_note": "Awakened Horned Demon Form with vine-like markings and fiery pink aura."
+    },
+    {
+      "id": "zenitsu",
+      "name": "Zenitsu Agatsuma",
+      "arabic_name": "زينيتسو أغاتسوما",
+      "faction": "SLAYER",
+      "style": "Thunder Breathing",
+      "sword_id": "zenitsu_sword",
+      "sword_name": "Golden Lightning Nichirin",
+      "archetype": "KATANA",
+      "primary": "#FFD60A",
+      "secondary": "#3D2C00",
+      "accent": "#FFF3B0",
+      "hair": "#F4A20C",
+      "skin": "#F3D2BA",
+      "eye": "#D97706",
+      "coat": "#F9C74F",
+      "blade_a": "#E0E0E0",
+      "blade_b": "#FFD60A",
+      "guard": "#F5B700",
+      "base_damage": 9.0,
+      "speed_bonus": 0.14,
+      "max_energy": 110,
+      "appearance_canon": "Yellow-to-orange gradient hair, yellow-and-orange haori patterned with white triangles.",
+      "weapon_canon": "Silver Nichirin blade with a golden lightning-bolt pattern running down the steel.",
+      "abilities": [
+        [
+          "Thunderclap and Flash",
+          "LIGHTNING_DASH",
+          4.5,
+          18,
+          10.5,
+          "Blink-speed dash striking everything along the path."
+        ],
+        [
+          "Sixfold Flash",
+          "MULTI_SLASH",
+          8.0,
+          28,
+          12.5,
+          "Chain of rapid lightning strikes around target."
+        ],
+        [
+          "Heat Lightning",
+          "LIGHTNING_STRIKE",
+          9.5,
+          30,
+          14.0,
+          "Calls down a targeted thunderbolt on nearest enemy."
+        ],
+        [
+          "Flaming Thunder God",
+          "ULTIMATE_STORM",
+          21.0,
+          72,
+          26.0,
+          "Massive golden dragon dash unleashing lightning storms."
+        ]
+      ],
+      "transform_note": "Unconscious Focus State emitting crackling golden sparks and extreme dash speed."
+    },
+    {
+      "id": "inosuke",
+      "name": "Inosuke Hashibira",
+      "arabic_name": "إينوسكي هاشيبيرا",
+      "faction": "SLAYER",
+      "style": "Beast Breathing",
+      "sword_id": "inosuke_sword",
+      "sword_name": "Serrated Beast Nichirin",
+      "archetype": "SERRATED",
+      "primary": "#4895EF",
+      "secondary": "#1D2D44",
+      "accent": "#A9D6E5",
+      "hair": "#1D2D44",
+      "skin": "#F0C8AE",
+      "eye": "#2D6A4F",
+      "coat": "#6C584C",
+      "blade_a": "#6C757D",
+      "blade_b": "#4895EF",
+      "guard": "#A39171",
+      "base_damage": 9.5,
+      "speed_bonus": 0.1,
+      "max_energy": 115,
+      "appearance_canon": "Boar-head mask worn over a bare chest, fur waist-pelt, blue-tipped black hair.",
+      "weapon_canon": "Dual indigo-grey Nichirin swords intentionally chipped into jagged saw-like edges with cloth-wrapped hilts.",
+      "abilities": [
+        [
+          "First Fang: Pierce",
+          "DASH_STRIKE",
+          4.5,
+          16,
+          9.0,
+          "Fierce twin thrust forward breaking enemy guards."
+        ],
+        [
+          "Second Fang: Slice",
+          "MULTI_SLASH",
+          6.5,
+          22,
+          10.5,
+          "X-shaped serrated slash cleaving foes."
+        ],
+        [
+          "Seventh Form: Spatial Awareness",
+          "HEAL_BUFF",
+          12.0,
+          26,
+          0.0,
+          "Heightens senses, speed, and enemy detection glow."
+        ],
+        [
+          "Tenth Fang: Whirling Fangs",
+          "ULTIMATE_STORM",
+          18.0,
+          58,
+          21.0,
+          "Spinning vortex of serrated blades tossing enemies back."
+        ]
+      ],
+      "transform_note": "Wild Boar Frenzy aura with increased attack ferocity and knockback."
+    },
+    {
+      "id": "rengoku",
+      "name": "Kyojuro Rengoku",
+      "arabic_name": "كيوجورو رينغوكو",
+      "faction": "SLAYER",
+      "style": "Flame Breathing",
+      "sword_id": "rengoku_sword",
+      "sword_name": "Flame Hashira Nichirin",
+      "archetype": "KATANA",
+      "primary": "#F77F00",
+      "secondary": "#540B0E",
+      "accent": "#FCBF49",
+      "hair": "#E85D04",
+      "skin": "#F2CCB7",
+      "eye": "#F48C06",
+      "coat": "#FFFFFF",
+      "blade_a": "#D62828",
+      "blade_b": "#FCBF49",
+      "guard": "#F77F00",
+      "base_damage": 11.0,
+      "speed_bonus": 0.07,
+      "max_energy": 130,
+      "appearance_canon": "Bright yellow hair with red tips, bold eyebrows, white haori edged in crimson flame gradients.",
+      "weapon_canon": "Flame-patterned red/orange Nichirin katana with a white-and-orange flame-shaped tsuba.",
+      "abilities": [
+        [
+          "Unknowing Fire",
+          "DASH_STRIKE",
+          5.0,
+          20,
+          11.0,
+          "Blazing forward charge engulfing targets in flame."
+        ],
+        [
+          "Rising Scorching Sun",
+          "FLAME_ARC",
+          6.5,
+          24,
+          12.5,
+          "Rising vertical wheel of fire launching enemies upward."
+        ],
+        [
+          "Flame Tiger",
+          "SLASH_WAVE",
+          10.0,
+          34,
+          15.5,
+          "Roaring tiger-shaped wave of intense fire."
+        ],
+        [
+          "Ninth Form: Rengoku",
+          "ULTIMATE_STORM",
+          22.0,
+          74,
+          27.0,
+          "Devastating dragon-flame meteor dash and inferno burst."
+        ]
+      ],
+      "transform_note": "Ignites full Flame Hashira spirit aura with continuous ember trails."
+    },
+    {
+      "id": "giyu",
+      "name": "Giyu Tomioka",
+      "arabic_name": "غيو توميوكا",
+      "faction": "SLAYER",
+      "style": "Water Breathing",
+      "sword_id": "giyu_sword",
+      "sword_name": "Water Hashira Nichirin",
+      "archetype": "KATANA",
+      "primary": "#0077B6",
+      "secondary": "#03045E",
+      "accent": "#90E0EF",
+      "hair": "#161A1D",
+      "skin": "#F0CCB8",
+      "eye": "#1D3557",
+      "coat": "#6A040F",
+      "blade_a": "#023E8A",
+      "blade_b": "#48CAE4",
+      "guard": "#03045E",
+      "base_damage": 10.0,
+      "speed_bonus": 0.07,
+      "max_energy": 125,
+      "appearance_canon": "Spiky black hair in a low ponytail, deep blue eyes, half-crimson / half-geometric patterned haori.",
+      "weapon_canon": "Deep ocean-blue Nichirin katana with hexagonal water-blue tsuba.",
+      "abilities": [
+        [
+          "Striking Tide",
+          "MULTI_SLASH",
+          5.0,
+          18,
+          9.5,
+          "Flowing succession of curving water slashes."
+        ],
+        [
+          "Water Basin",
+          "AOE_BURST",
+          8.0,
+          26,
+          12.0,
+          "Circular water ring knocking back attackers."
+        ],
+        [
+          "Constant Flux",
+          "DASH_STRIKE",
+          10.0,
+          34,
+          14.5,
+          "Dragon-like spiraling water dash with high power."
+        ],
+        [
+          "Eleventh Form: Dead Calm",
+          "HEAL_BUFF",
+          18.0,
+          48,
+          0.0,
+          "Extreme defensive lull granting Resistance IV and deflecting blows."
+        ]
+      ],
+      "transform_note": "Activates serene Water Hashira calm aura and Demon Slayer Mark."
+    },
+    {
+      "id": "shinobu",
+      "name": "Shinobu Kocho",
+      "arabic_name": "شينوبو كوتشو",
+      "faction": "SLAYER",
+      "style": "Insect Breathing",
+      "sword_id": "shinobu_sword",
+      "sword_name": "Wisteria Stinger Nichirin",
+      "archetype": "STINGER",
+      "primary": "#9D4EDD",
+      "secondary": "#240046",
+      "accent": "#FF85A1",
+      "hair": "#1A1423",
+      "skin": "#F6DDD5",
+      "eye": "#7209B7",
+      "coat": "#F1FAEE",
+      "blade_a": "#CBD5E1",
+      "blade_b": "#9D4EDD",
+      "guard": "#2EC4B6",
+      "base_damage": 8.0,
+      "speed_bonus": 0.13,
+      "max_energy": 120,
+      "appearance_canon": "Black hair fading to purple tipped with a butterfly hairpin, white haori styled like butterfly wings.",
+      "weapon_canon": "Ultra-thin stinger-tipped Nichirin blade designed for thrusting and delivering fictional wisteria poison.",
+      "abilities": [
+        [
+          "Butterfly Dance: Caprice",
+          "DASH_STRIKE",
+          4.5,
+          16,
+          8.0,
+          "Swift leaping stinger strike injecting poison."
+        ],
+        [
+          "Bee Sting: True Flutter",
+          "POISON_STRIKE",
+          6.5,
+          22,
+          10.0,
+          "High-velocity piercing thrust with potent toxin."
+        ],
+        [
+          "Dragonfly Dance",
+          "MULTI_SLASH",
+          8.5,
+          28,
+          11.5,
+          "Six rapid toxin-laced thrusts in quick succession."
+        ],
+        [
+          "Centipede Dance: Hundred-Legged",
+          "ULTIMATE_STORM",
+          19.0,
+          64,
+          21.0,
+          "Blinding zigzag barrage coating targets in wisteria venom."
+        ]
+      ],
+      "transform_note": "Butterfly wing particle aura with elevated agility and jump boost."
+    },
+    {
+      "id": "sanemi",
+      "name": "Sanemi Shinazugawa",
+      "arabic_name": "سانيمي شينازوغاوا",
+      "faction": "SLAYER",
+      "style": "Wind Breathing",
+      "sword_id": "sanemi_sword",
+      "sword_name": "Wind Hashira Nichirin",
+      "archetype": "KATANA",
+      "primary": "#2D6A4F",
+      "secondary": "#081C15",
+      "accent": "#95D5B2",
+      "hair": "#EAEAEA",
+      "skin": "#E6C2A8",
+      "eye": "#52B788",
+      "coat": "#FFFFFF",
+      "blade_a": "#1B4332",
+      "blade_b": "#74C69D",
+      "guard": "#2D6A4F",
+      "base_damage": 11.0,
+      "speed_bonus": 0.11,
+      "max_energy": 130,
+      "appearance_canon": "Spiky white hair, scarred face and chest, open uniform coat under a white haori.",
+      "weapon_canon": "Emerald-green Nichirin katana with spiked dark-green tsuba.",
+      "abilities": [
+        [
+          "Dust Whirlwind Cutter",
+          "DASH_STRIKE",
+          4.5,
+          18,
+          10.5,
+          "Forward cyclone dash carving through enemies."
+        ],
+        [
+          "Claws-Purifying Wind",
+          "SLASH_WAVE",
+          7.0,
+          26,
+          13.0,
+          "Four claw-like wind waves slicing outward."
+        ],
+        [
+          "Gale, Sudden Gusts",
+          "AOE_BURST",
+          10.0,
+          34,
+          15.0,
+          "Explosive air burst hurling nearby foes away."
+        ],
+        [
+          "Idaten Typhoon",
+          "ULTIMATE_STORM",
+          21.0,
+          70,
+          25.0,
+          "Massive raging wind vortex decimating the battlefield."
+        ]
+      ],
+      "transform_note": "Activates ferocious Wind Hashira Mark and swirling emerald gales."
+    },
+    {
+      "id": "obanai",
+      "name": "Obanai Iguro",
+      "arabic_name": "أوباناي إيغورو",
+      "faction": "SLAYER",
+      "style": "Serpent Breathing",
+      "sword_id": "obanai_sword",
+      "sword_name": "Serpent Curved Nichirin",
+      "archetype": "WAVED",
+      "primary": "#6C757D",
+      "secondary": "#1A1A2E",
+      "accent": "#4CC9F0",
+      "hair": "#141414",
+      "skin": "#F3D9C6",
+      "eye": "#F4D35E",
+      "coat": "#E9ECEF",
+      "blade_a": "#495057",
+      "blade_b": "#B8C0FF",
+      "guard": "#C9A227",
+      "base_damage": 10.0,
+      "speed_bonus": 0.1,
+      "max_energy": 125,
+      "appearance_canon": "Black hair, heterochromatic eyes (yellow/turquoise), mouth bandages, black-and-white striped haori, white serpent Kaburamaru.",
+      "weapon_canon": "Lavender-grey wavy kris-style Nichirin blade built for twisting strikes around defenses.",
+      "abilities": [
+        [
+          "Winding Serpent Slash",
+          "SLASH_WAVE",
+          5.0,
+          18,
+          9.5,
+          "Snaking curved wave bending through enemy lines."
+        ],
+        [
+          "Venom Fangs of the Narrow Head",
+          "DASH_STRIKE",
+          7.0,
+          24,
+          11.5,
+          "Curving blink strike to the target's blind spot."
+        ],
+        [
+          "Coil Choke",
+          "AOE_BURST",
+          9.5,
+          30,
+          13.5,
+          "Spiraling constrictor strike slowing and damaging foes."
+        ],
+        [
+          "Twin-Headed Reptile",
+          "ULTIMATE_STORM",
+          20.0,
+          66,
+          23.0,
+          "Dual slithering waves devastating a wide cone."
+        ]
+      ],
+      "transform_note": "Serpent Hashira Mark with twisting mist-grey sword arcs."
+    },
+    {
+      "id": "mitsuri",
+      "name": "Mitsuri Kanroji",
+      "arabic_name": "ميتسوري كانروجي",
+      "faction": "SLAYER",
+      "style": "Love Breathing",
+      "sword_id": "mitsuri_sword",
+      "sword_name": "Love Whip-Blade Nichirin",
+      "archetype": "WHIP_BLADE",
+      "primary": "#FF69B4",
+      "secondary": "#3C1642",
+      "accent": "#9EF01A",
+      "hair": "#FF85A1",
+      "skin": "#F7D9CD",
+      "eye": "#70E000",
+      "coat": "#FFFFFF",
+      "blade_a": "#FF4D8D",
+      "blade_b": "#FFC2D4",
+      "guard": "#FF5D8F",
+      "base_damage": 9.5,
+      "speed_bonus": 0.11,
+      "max_energy": 125,
+      "appearance_canon": "Three thick braids fading from pink to lime green, white haori, playful affectionate demeanor.",
+      "weapon_canon": "Ultra-thin flexible whip-like pink Nichirin blade with a four-leaf-clover heart tsuba.",
+      "abilities": [
+        [
+          "Shivers of First Love",
+          "DASH_STRIKE",
+          4.5,
+          18,
+          9.5,
+          "Whip-like sweeping lunge across wide distance."
+        ],
+        [
+          "Love Pangs",
+          "SLASH_WAVE",
+          7.0,
+          24,
+          11.5,
+          "Arcing pink ribbon slashes hitting multiple targets."
+        ],
+        [
+          "Catlove Shower",
+          "MULTI_SLASH",
+          9.5,
+          32,
+          13.5,
+          "Acrobatic arched storm of rapid whip strikes."
+        ],
+        [
+          "Swaying Love, Wildclaw",
+          "ULTIMATE_STORM",
+          19.5,
+          65,
+          22.5,
+          "Twirling cyclone of elongated pink whip blades."
+        ]
+      ],
+      "transform_note": "Heart-shaped Love Hashira Mark with glowing rose ribbon trails."
+    },
+    {
+      "id": "muichiro",
+      "name": "Muichiro Tokito",
+      "arabic_name": "مويتشيرو توكيتو",
+      "faction": "SLAYER",
+      "style": "Mist Breathing",
+      "sword_id": "muichiro_sword",
+      "sword_name": "Mist Hashira Nichirin",
+      "archetype": "KATANA",
+      "primary": "#48CAE4",
+      "secondary": "#1D3557",
+      "accent": "#CAF0F8",
+      "hair": "#212529",
+      "skin": "#F2DDD5",
+      "eye": "#72EFDD",
+      "coat": "#1B263B",
+      "blade_a": "#ADE8F4",
+      "blade_b": "#FFFFFF",
+      "guard": "#343A40",
+      "base_damage": 10.0,
+      "speed_bonus": 0.12,
+      "max_energy": 125,
+      "appearance_canon": "Long black hair fading to mint-cyan, pale mint eyes, baggy dark uniform obscuring movement.",
+      "weapon_canon": "Pure white Nichirin katana with rectangular hollowed-out guard.",
+      "abilities": [
+        [
+          "Low Clouds, Distant Haze",
+          "DASH_STRIKE",
+          4.5,
+          16,
+          9.5,
+          "Quick straight thrust cloaked in mist."
+        ],
+        [
+          "Eight-Layered Mist",
+          "MULTI_SLASH",
+          7.0,
+          24,
+          11.5,
+          "Rapid layered slashes disrupting enemy timing."
+        ],
+        [
+          "Scattering Mist Splash",
+          "AOE_BURST",
+          9.0,
+          28,
+          12.5,
+          "Explosive mist cloud blinding and slowing foes."
+        ],
+        [
+          "Seventh Form: Obscuring Clouds",
+          "ULTIMATE_STORM",
+          20.0,
+          66,
+          23.0,
+          "Shifts speed inside thick mist for rapid invisible strikes."
+        ]
+      ],
+      "transform_note": "Cloud-marked Mist Hashira state with dense pale-blue shroud."
+    },
+    {
+      "id": "gyomei",
+      "name": "Gyomei Himejima",
+      "arabic_name": "غيومي هيميجيما",
+      "faction": "SLAYER",
+      "style": "Stone Breathing",
+      "sword_id": "gyomei_flail",
+      "sword_name": "Stone Hashira Flail-Axe",
+      "archetype": "FLAIL_AXE",
+      "primary": "#8D99AE",
+      "secondary": "#2B2D42",
+      "accent": "#EDF2F4",
+      "hair": "#1C1C1C",
+      "skin": "#E6C7B2",
+      "eye": "#E5E5E5",
+      "coat": "#556B2F",
+      "blade_a": "#4A4E69",
+      "blade_b": "#9A8C98",
+      "guard": "#22223B",
+      "base_damage": 13.0,
+      "speed_bonus": 0.02,
+      "max_energy": 140,
+      "appearance_canon": "Towering blind monk-slayer with forehead scar, massive prayer beads, olive-green haori.",
+      "weapon_canon": "Chained spiked Nichirin flail paired with a heavy pole-axe connected by pure Nichirin chain.",
+      "abilities": [
+        [
+          "Serpentinite Bipolar",
+          "SLASH_WAVE",
+          6.0,
+          22,
+          12.5,
+          "Sweeping heavy chain-axe arc crushing armor."
+        ],
+        [
+          "Upper Smash",
+          "AOE_BURST",
+          8.5,
+          30,
+          15.0,
+          "Ground slam sending shockwave tremors outward."
+        ],
+        [
+          "Stone Skin",
+          "HEAL_BUFF",
+          12.0,
+          32,
+          0.0,
+          "Hardens defense with Resistance III and Knockback immunity."
+        ],
+        [
+          "Arcs of Justice",
+          "ULTIMATE_STORM",
+          23.0,
+          76,
+          28.0,
+          "Catastrophic spinning flail-and-axe barrage shattering terrain."
+        ]
+      ],
+      "transform_note": "Cracked-stone Hashira Mark granting immense toughness and earth particles."
+    },
+    {
+      "id": "akaza",
+      "name": "Akaza",
+      "arabic_name": "أكازا",
+      "faction": "DEMON",
+      "style": "Destructive Death (Soryu Martial Arts)",
+      "sword_id": "akaza_gauntlets",
+      "sword_name": "Destructive Death Gauntlets",
+      "archetype": "GAUNTLET",
+      "primary": "#00B4D8",
+      "secondary": "#1D2D44",
+      "accent": "#FF4D8D",
+      "hair": "#E6396F",
+      "skin": "#D8E2DC",
+      "eye": "#F4D35E",
+      "coat": "#6A040F",
+      "blade_a": "#0077B6",
+      "blade_b": "#90E0EF",
+      "guard": "#FF4D8D",
+      "base_damage": 11.0,
+      "speed_bonus": 0.12,
+      "max_energy": 135,
+      "appearance_canon": "Short bright pink hair, blue line tattoos across pale skin, gold eyes reading 'Upper Three', short magenta vest.",
+      "weapon_canon": "Bare-handed martial artist firing compressed air shockwaves (modeled as glowing energy gauntlets).",
+      "abilities": [
+        [
+          "Air Type",
+          "SLASH_WAVE",
+          4.5,
+          18,
+          10.5,
+          "Long-range invisible air cannon punches."
+        ],
+        [
+          "Disorder",
+          "MULTI_SLASH",
+          7.0,
+          26,
+          13.0,
+          "Blistering barrage of overlapping shockwave fists."
+        ],
+        [
+          "Compass Needle",
+          "HEAL_BUFF",
+          12.0,
+          30,
+          0.0,
+          "Deploys snowflake compass granting haste and strength."
+        ],
+        [
+          "Blue Silver Chaotic Afterglow",
+          "ULTIMATE_STORM",
+          21.0,
+          72,
+          26.0,
+          "Omni-directional storm of devastating air-pressure blows."
+        ]
+      ],
+      "transform_note": "Glowing blue Compass Needle aura beneath the player's feet."
+    },
+    {
+      "id": "doma",
+      "name": "Doma",
+      "arabic_name": "دوما",
+      "faction": "DEMON",
+      "style": "Cryokinesis (Blood Demon Art)",
+      "sword_id": "doma_fans",
+      "sword_name": "Golden War Fans",
+      "archetype": "FAN",
+      "primary": "#90E0EF",
+      "secondary": "#03045E",
+      "accent": "#FFD166",
+      "hair": "#E5D3B3",
+      "skin": "#EDE7E3",
+      "eye": "#FF9F1C",
+      "coat": "#7F1D1D",
+      "blade_a": "#C9A227",
+      "blade_b": "#CAF0F8",
+      "guard": "#B5171E",
+      "base_damage": 10.5,
+      "speed_bonus": 0.08,
+      "max_energy": 135,
+      "appearance_canon": "Pale blond hair with blood-red stain on crown, rainbow-colored eyes, ornate crimson tunic.",
+      "weapon_canon": "Twin razor-sharp golden tessen war fans used to spread lethal frost clouds.",
+      "abilities": [
+        [
+          "Lotus Vines",
+          "ICE_WAVE",
+          5.5,
+          20,
+          10.0,
+          "Freezing frost vines slowing and damaging targets."
+        ],
+        [
+          "Freezing Clouds",
+          "AOE_BURST",
+          8.5,
+          28,
+          12.0,
+          "Chilling mist zone inflicting Slowness III and frost damage."
+        ],
+        [
+          "Barren Hanging Garden",
+          "MULTI_SLASH",
+          10.0,
+          32,
+          13.5,
+          "Flurry of fan-slashed ice arcs cutting enemies."
+        ],
+        [
+          "Rime - Water Lily Bodhisattva",
+          "ULTIMATE_STORM",
+          23.0,
+          76,
+          26.0,
+          "Towering ice blizzard freezing all nearby enemies."
+        ]
+      ],
+      "transform_note": "Surrounds player with shimmering lotus frost crystals and golden accents."
+    },
+    {
+      "id": "gyutaro",
+      "name": "Gyutaro",
+      "arabic_name": "غيوتارو",
+      "faction": "DEMON",
+      "style": "Blood Demon Art: Poison Blood Sickles",
+      "sword_id": "gyutaro_sickle",
+      "sword_name": "Flesh Blood Sickles",
+      "archetype": "SICKLE",
+      "primary": "#38B000",
+      "secondary": "#1B0B14",
+      "accent": "#C9184A",
+      "hair": "#212529",
+      "skin": "#BCC4BA",
+      "eye": "#F4D35E",
+      "coat": "#2D3A3A",
+      "blade_a": "#800F2F",
+      "blade_b": "#70E000",
+      "guard": "#1A1A1A",
+      "base_damage": 10.5,
+      "speed_bonus": 0.1,
+      "max_energy": 125,
+      "appearance_canon": "Gaunt scarred demon with jagged black-and-green hair, dark blotches, sickly pale complexion.",
+      "weapon_canon": "Twin curved sickles formed from his own flesh and venom-infused blood.",
+      "abilities": [
+        [
+          "Flying Blood Sickles",
+          "POISON_STRIKE",
+          5.0,
+          18,
+          9.5,
+          "Hurls venomous crimson-green blades at targets."
+        ],
+        [
+          "Rampant Arc Rampage",
+          "MULTI_SLASH",
+          7.5,
+          26,
+          12.0,
+          "Sweeping barrage of poison-coated sickle slashes."
+        ],
+        [
+          "Blood Venom",
+          "HEAL_BUFF",
+          12.0,
+          28,
+          0.0,
+          "Grants toxic aura retaliating against melee attackers."
+        ],
+        [
+          "Rotating Circular Slashes",
+          "ULTIMATE_STORM",
+          20.0,
+          68,
+          24.0,
+          "Explosive 360-degree blood-blade maelstrom."
+        ]
+      ],
+      "transform_note": "Toxic crimson-green mist enveloping the sickles."
+    },
+    {
+      "id": "daki",
+      "name": "Daki",
+      "arabic_name": "داكي",
+      "faction": "DEMON",
+      "style": "Blood Demon Art: Obi Sash Manipulation",
+      "sword_id": "daki_obi",
+      "sword_name": "Crimson Obi Sash Blade",
+      "archetype": "WHIP_BLADE",
+      "primary": "#FF006E",
+      "secondary": "#2B061E",
+      "accent": "#9EF01A",
+      "hair": "#E9ECEF",
+      "skin": "#F7E1D7",
+      "eye": "#80ED99",
+      "coat": "#D90429",
+      "blade_a": "#FF006E",
+      "blade_b": "#FFD166",
+      "guard": "#2B061E",
+      "base_damage": 9.5,
+      "speed_bonus": 0.11,
+      "max_energy": 120,
+      "appearance_canon": "Oiran demon with silver-green hair, floral ornaments, and trailing silk obi sashes.",
+      "weapon_canon": "Razor-edged living silk obi sashes able to slice structures from afar.",
+      "abilities": [
+        [
+          "Eight-Layered Obi Slash",
+          "SLASH_WAVE",
+          5.0,
+          18,
+          9.5,
+          "Wide layered silk slashes tearing forward."
+        ],
+        [
+          "Silk Whip Snare",
+          "DASH_STRIKE",
+          7.0,
+          24,
+          10.5,
+          "Pulls and lashes targets with sweeping obi ribbons."
+        ],
+        [
+          "Sash Barrier",
+          "HEAL_BUFF",
+          11.0,
+          26,
+          0.0,
+          "Protective silk wrap granting temporary Absorption."
+        ],
+        [
+          "Crimson Ribbon Storm",
+          "ULTIMATE_STORM",
+          19.0,
+          62,
+          22.0,
+          "Frenzied multi-directional obi assault."
+        ]
+      ],
+      "transform_note": "Floating glowing silk sashes encircling the character."
+    },
+    {
+      "id": "tengen",
+      "name": "Tengen Uzui",
+      "arabic_name": "تينغين أوزوي",
+      "faction": "SLAYER",
+      "style": "Sound Breathing",
+      "sword_id": "tengen_cleaver",
+      "sword_name": "Twin Sound Cleavers",
+      "archetype": "CLEAVER",
+      "primary": "#FF9F1C",
+      "secondary": "#1A1A2E",
+      "accent": "#E63946",
+      "hair": "#E9ECEF",
+      "skin": "#E6C2A8",
+      "eye": "#9D0208",
+      "coat": "#1B263B",
+      "blade_a": "#495057",
+      "blade_b": "#FF9F1C",
+      "guard": "#C9A227",
+      "base_damage": 11.5,
+      "speed_bonus": 0.1,
+      "max_energy": 130,
+      "appearance_canon": "Tall muscular shinobi with white hair, jeweled headband, flashy red eye markings, sleeveless uniform.",
+      "weapon_canon": "Massive dual notched amber-and-dark-steel Nichirin cleavers linked by a heavy chain.",
+      "abilities": [
+        [
+          "Roar",
+          "AOE_BURST",
+          5.5,
+          20,
+          11.0,
+          "Explosive downward cleaver slam blasting nearby foes."
+        ],
+        [
+          "Constant Resounding Slashes",
+          "MULTI_SLASH",
+          8.0,
+          28,
+          13.5,
+          "Spinning chained-cleaver explosions."
+        ],
+        [
+          "String Performance",
+          "DASH_STRIKE",
+          10.0,
+          34,
+          15.0,
+          "High-speed rhythmic charge through explosive beads."
+        ],
+        [
+          "Musical Score Finale",
+          "ULTIMATE_STORM",
+          22.0,
+          72,
+          25.0,
+          "Deafening symphony of thunderous explosive slashes."
+        ]
+      ],
+      "transform_note": "Sparkling golden-amber shinobi aura with explosive ring bursts."
+    },
+    {
+      "id": "genya",
+      "name": "Genya Shinazugawa",
+      "arabic_name": "غينيا شينازوغاوا",
+      "faction": "SLAYER",
+      "style": "Nichirin Shotgun & Demon Absorption",
+      "sword_id": "genya_gunblade",
+      "sword_name": "Nichirin Sawed-Off & Wakizashi",
+      "archetype": "GUNBLADE",
+      "primary": "#5E548E",
+      "secondary": "#1A1423",
+      "accent": "#E0B1CB",
+      "hair": "#1C1C1C",
+      "skin": "#E6C2A8",
+      "eye": "#2B2D42",
+      "coat": "#5F0F40",
+      "blade_a": "#3A3A3F",
+      "blade_b": "#9F86C0",
+      "guard": "#231942",
+      "base_damage": 9.5,
+      "speed_bonus": 0.08,
+      "max_energy": 120,
+      "appearance_canon": "Tall mohawk with scar across nose, maroon haori, aggressive demon-hybrid eyes when transformed.",
+      "weapon_canon": "Double-barreled sawed-off shotgun firing Nichirin pellets paired with a short wakizashi blade.",
+      "abilities": [
+        [
+          "Nichirin Buckshot",
+          "SLASH_WAVE",
+          4.5,
+          18,
+          10.0,
+          "Fires explosive spread blast straight ahead."
+        ],
+        [
+          "Hybrid Slash",
+          "DASH_STRIKE",
+          6.5,
+          22,
+          10.5,
+          "Lunging wakizashi strike boosted by demon vigor."
+        ],
+        [
+          "Demon Assimilation",
+          "HEAL_BUFF",
+          12.0,
+          30,
+          0.0,
+          "Temporarily gains demon regeneration and strength."
+        ],
+        [
+          "Bloodshot Volley",
+          "ULTIMATE_STORM",
+          19.0,
+          62,
+          22.0,
+          "Overcharged barrage of Nichirin shells and dark slashes."
+        ]
+      ],
+      "transform_note": "Shifts eyes black with yellow irises and emits purple hybrid aura."
+    },
+    {
+      "id": "kanao",
+      "name": "Kanao Tsuyuri",
+      "arabic_name": "كاناو تسويوري",
+      "faction": "SLAYER",
+      "style": "Flower Breathing",
+      "sword_id": "kanao_sword",
+      "sword_name": "Petal Flower Nichirin",
+      "archetype": "KATANA",
+      "primary": "#F497B6",
+      "secondary": "#3C1642",
+      "accent": "#FFFFFF",
+      "hair": "#1B1B1E",
+      "skin": "#F7E1D7",
+      "eye": "#8338EC",
+      "coat": "#F8F9FA",
+      "blade_a": "#FF758F",
+      "blade_b": "#FFE5EC",
+      "guard": "#F497B6",
+      "base_damage": 9.5,
+      "speed_bonus": 0.11,
+      "max_energy": 120,
+      "appearance_canon": "Side ponytail with butterfly clasp, lilac-pink eyes, crisp white cape over Demon Slayer uniform.",
+      "weapon_canon": "Soft pink-tinted Nichirin katana with delicate petal-trimmed tsuba.",
+      "abilities": [
+        [
+          "Honorable Shadow Plum",
+          "MULTI_SLASH",
+          5.0,
+          18,
+          9.5,
+          "Graceful defensive flurry deflecting attacks."
+        ],
+        [
+          "Crimson Hanagoromo",
+          "SLASH_WAVE",
+          7.0,
+          24,
+          11.5,
+          "Single twisting petal-pink wave arc."
+        ],
+        [
+          "Whirling Peach",
+          "DASH_STRIKE",
+          8.5,
+          26,
+          12.0,
+          "Evading leap turning into a precision strike."
+        ],
+        [
+          "Equinoctial Vermilion Eye",
+          "ULTIMATE_STORM",
+          21.0,
+          66,
+          24.0,
+          "Hyper-perception state slowing perceived combat with rapid petals."
+        ]
+      ],
+      "transform_note": "Swirling sakura petals and luminous vermilion perception aura."
+    },
+    {
+      "id": "yoriichi",
+      "name": "Yoriichi Tsugikuni",
+      "arabic_name": "يوريتشي تسوغيكوني",
+      "faction": "SLAYER",
+      "style": "Sun Breathing (Original)",
+      "sword_id": "yoriichi_sword",
+      "sword_name": "Crimson Sun Nichirin",
+      "archetype": "KATANA",
+      "primary": "#D00000",
+      "secondary": "#370617",
+      "accent": "#FFBA08",
+      "hair": "#1C0B0E",
+      "skin": "#F2CCB7",
+      "eye": "#9D0208",
+      "coat": "#9D0208",
+      "blade_a": "#9D0208",
+      "blade_b": "#FFBA08",
+      "guard": "#1A0505",
+      "base_damage": 14.0,
+      "speed_bonus": 0.13,
+      "max_energy": 160,
+      "appearance_canon": "Long crimson-tipped dark hair in a ponytail, permanent flame-shaped forehead mark, red haori, hanafuda earrings.",
+      "weapon_canon": "Jet-black blade that burns bright crimson-red in battle, with black-and-gold tsuba.",
+      "abilities": [
+        [
+          "Dance of the Sun",
+          "FLAME_ARC",
+          4.5,
+          20,
+          12.5,
+          "Radiant solar arc slicing cleanly through armor."
+        ],
+        [
+          "Clear Blue Sky",
+          "MULTI_SLASH",
+          7.0,
+          28,
+          15.0,
+          "360-degree blazing sun wheel incinerating foes."
+        ],
+        [
+          "Beneficent Radiance",
+          "DASH_STRIKE",
+          9.0,
+          32,
+          16.5,
+          "Spiraling solar leap obliterating everything in path."
+        ],
+        [
+          "Thirteenth Form: Origin Sun",
+          "ULTIMATE_STORM",
+          22.0,
+          80,
+          32.0,
+          "Unstoppable chain of twelve linked solar forms."
+        ]
+      ],
+      "transform_note": "Permanent Demon Slayer Mark & Transparent World golden-crimson halo."
+    }
+  ]
+}
