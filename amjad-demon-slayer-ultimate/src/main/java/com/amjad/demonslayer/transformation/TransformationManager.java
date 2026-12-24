@@ -34,7 +34,7 @@ public class TransformationManager {
     public static String getClientCharacterId(UUID uuid) {
         String val = CLIENT_REMOTE_CHAR.get(uuid);
         if (val == null) return null;
-        return val.split("\|")[0];
+        return val.split("\\\\|", 2)[0];
     }
 
     public static boolean isClientTransformed(UUID uuid) {
@@ -56,7 +56,6 @@ public class TransformationManager {
 
         state.cooldowns.tick();
         if (state.getActiveCharacter() != null) {
-            // Smooth energy regeneration
             if (player.age % 4 == 0 && state.energy < state.maxEnergy) {
                 state.energy = Math.min(state.maxEnergy, state.energy + (state.transformed ? 2 : 1));
             }
