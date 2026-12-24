@@ -8,6 +8,8 @@ import com.amjad.demonslayer.network.ModNetworking;
 import com.amjad.demonslayer.world.ModEntities;
 import net.fabricmc.fabric.api.client.rendereregistry.v1.EntityRendererRegistry;
 import net.minecraft.client.render.entity.VillagerEntityRenderer;
+import net.minecraft.client.MinecraftClient;
+import net.minecraft.resource.ReloadableResourceManager;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.rendering.v1.HudRenderCallback;
@@ -15,7 +17,7 @@ import net.fabricmc.fabric.api.client.rendering.v1.HudRenderCallback;
 public class AmjadDemonSlayerClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
-        EntityRendererRegistry.register(ModEntities.DEMON_TRAINER, (dispatcher, resourceManager) -> new VillagerEntityRenderer(dispatcher, resourceManager));
+        EntityRendererRegistry.register(ModEntities.DEMON_TRAINER, dispatcher -> new VillagerEntityRenderer(dispatcher, (ReloadableResourceManager) MinecraftClient.getInstance().getResourceManager()));
         ModKeybindings.registerAll();
         ModNetworking.registerClientReceivers();
 
