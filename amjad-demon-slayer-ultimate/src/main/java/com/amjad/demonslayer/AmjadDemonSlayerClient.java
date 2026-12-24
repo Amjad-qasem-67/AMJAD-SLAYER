@@ -7,11 +7,7 @@ import com.amjad.demonslayer.client.screen.ModKeybindings;
 import com.amjad.demonslayer.network.ModNetworking;
 import com.amjad.demonslayer.world.ModEntities;
 import net.fabricmc.fabric.api.client.rendereregistry.v1.EntityRendererRegistry;
-import net.minecraft.client.render.entity.EntityRenderer;
-import net.minecraft.client.util.math.MatrixStack;
-import net.minecraft.client.render.VertexConsumerProvider;
-import net.minecraft.util.Identifier;
-import com.amjad.demonslayer.world.DemonTrainerEntity;
+import net.minecraft.client.render.entity.VillagerEntityRenderer;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.rendering.v1.HudRenderCallback;
@@ -19,17 +15,7 @@ import net.fabricmc.fabric.api.client.rendering.v1.HudRenderCallback;
 public class AmjadDemonSlayerClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
-        EntityRendererRegistry.register(ModEntities.DEMON_TRAINER, dispatcher -> new EntityRenderer<DemonTrainerEntity>(dispatcher) {
-            @Override
-            public void render(DemonTrainerEntity entity, float yaw, float tickDelta, MatrixStack matrices, VertexConsumerProvider vertices, int light) {
-                super.render(entity, yaw, tickDelta, matrices, vertices, light);
-            }
-
-            @Override
-            protected Identifier getTexture(DemonTrainerEntity entity) {
-                return new Identifier("minecraft", "textures/entity/villager/villager.png");
-            }
-        });
+        EntityRendererRegistry.register(ModEntities.DEMON_TRAINER, (dispatcher, context) -> new VillagerEntityRenderer(dispatcher, context.getResourceManager()));
         ModKeybindings.registerAll();
         ModNetworking.registerClientReceivers();
 
