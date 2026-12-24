@@ -1,0 +1,35 @@
+name: Unpack AMJAD DEMON SLAYER project
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "amjad-demon-slayer-ultimate-1.16.5.zip"
+      - ".github/workflows/unpack-project.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Extract project archive
+        run: |
+          test -f amjad-demon-slayer-ultimate-1.16.5.zip
+          unzip -o amjad-demon-slayer-ultimate-1.16.5.zip -d .
+          test -f amjad-demon-slayer-ultimate/build.gradle
+          test -f amjad-demon-slayer-ultimate/src/main/resources/fabric.mod.json
+      - name: Commit extracted files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add amjad-demon-slayer-ultimate
+          if git diff --cached --quiet; then
+            echo "No extracted changes to commit."
+          else
+            git commit -m "Extract AMJAD DEMON SLAYER Fabric project"
+            git push
+          fi
