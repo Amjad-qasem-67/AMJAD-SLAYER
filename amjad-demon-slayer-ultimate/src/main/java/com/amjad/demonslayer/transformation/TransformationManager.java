@@ -34,7 +34,7 @@ public class TransformationManager {
     public static String getClientCharacterId(UUID uuid) {
         String val = CLIENT_REMOTE_CHAR.get(uuid);
         if (val == null) return null;
-        return val.split("\\\\|", 2)[0];
+        return val.split("\\|", 2)[0];
     }
 
     public static boolean isClientTransformed(UUID uuid) {
