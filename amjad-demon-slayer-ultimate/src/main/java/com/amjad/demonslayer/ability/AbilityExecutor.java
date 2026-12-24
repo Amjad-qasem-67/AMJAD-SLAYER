@@ -70,7 +70,7 @@ public class AbilityExecutor {
                 player.velocityModified = true;
                 dealConeDamage(player, world, origin, look, 10.0, finalDmg, 1.1);
                 world.playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.ENTITY_LIGHTNING_BOLT_THUNDER, SoundCategory.PLAYERS, 0.8f, 1.4f);
-                world.spawnParticles(ParticleTypes.ELECTRIC_SPARK, origin.x + look.x * 3.0, origin.y, origin.z + look.z * 3.0, 26, 1.5, 0.6, 1.5, 0.15);
+                world.spawnParticles(ParticleTypes.CRIT, origin.x + look.x * 3.0, origin.y, origin.z + look.z * 3.0, 26, 1.5, 0.6, 1.5, 0.15);
                 break;
             case LIGHTNING_STRIKE:
                 LivingEntity target = findNearestEnemy(player, world, 14.0);
