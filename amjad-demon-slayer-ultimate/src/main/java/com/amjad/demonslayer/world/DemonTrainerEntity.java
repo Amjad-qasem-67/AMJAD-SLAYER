@@ -17,7 +17,7 @@ public class DemonTrainerEntity extends VillagerEntity {
     }
 
     @Override
-    protected ActionResult interactMob(PlayerEntity player, Hand hand) {
+    public ActionResult interactMob(PlayerEntity player, Hand hand) {
         if (!world.isClient && player instanceof ServerPlayerEntity) {
             ServerPlayerEntity sp = (ServerPlayerEntity) player;
             ProgressionManager.awardXp(sp, "tanjiro", 30);
