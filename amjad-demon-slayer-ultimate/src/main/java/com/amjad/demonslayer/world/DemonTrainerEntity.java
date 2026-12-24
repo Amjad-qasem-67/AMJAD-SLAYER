@@ -2,7 +2,7 @@ package com.amjad.demonslayer.world;
 
 import com.amjad.demonslayer.progression.ProgressionManager;
 import net.minecraft.entity.EntityType;
-import net.minecraft.entity.mob.PathAwareEntity;
+import net.minecraft.entity.passive.VillagerEntity;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.server.network.ServerPlayerEntity;
 import net.minecraft.text.LiteralText;
@@ -10,8 +10,8 @@ import net.minecraft.util.ActionResult;
 import net.minecraft.util.Hand;
 import net.minecraft.world.World;
 
-public class DemonTrainerEntity extends PathAwareEntity {
-    public DemonTrainerEntity(EntityType<? extends PathAwareEntity> type, World world) {
+public class DemonTrainerEntity extends VillagerEntity {
+    public DemonTrainerEntity(EntityType<? extends VillagerEntity> type, World world) {
         super(type, world);
         this.setPersistent();
     }
